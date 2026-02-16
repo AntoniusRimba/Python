@@ -1,0 +1,4 @@
+New York,NY,80.1,82.7
+Los Angeles,CA,36.9,38.84
+Chicago,IL,29.0,28.7
+Houston,TX,19.5,22.4

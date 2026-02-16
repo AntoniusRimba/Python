@@ -1,0 +1,614 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "# Latihan 3 - Kondisi dan Perulangan\n",
+    "\n",
+    "## NIM     : 245314033\n",
+    "\n",
+    "## NAMA  Yohanis Celvin Dwi Pratama Umbu Pati\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "1. Buatlah program untuk memasukkan sebuah bilangan, kemudian tampilkan pesan apakah bilangan tersebut sama dengan 10, lebih dari 10 atau lebih kecil dari 10!"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukkan sebuah bilangan :  10\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "angka sama dengan 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "angka=int(input(\"Masukkan sebuah bilangan : \"))\n",
+    "\n",
+    "if(angka ==10):\n",
+    "    print(\"angka sama dengan 10\")\n",
+    "elif(angka > 10):\n",
+    "    print(\"angka lebih besar dari 10\")\n",
+    "else:\n",
+    "    print(\"angka kurang dari 10\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "2. Buatlah program untuk mengklasifikasikan Body Mass Index (BMI) yaitu:\n",
+    "    * BMI < 18.5 terlalu kurus\n",
+    "    * 18.5 <= BMI <= 25 normal\n",
+    "    * 25 < BMI <= 30 kelebihan berat badan\n",
+    "    * BMI > 30 obesitas\n",
+    "    \n",
+    "    Terlebih dahulu mintalah pengguna memasukkan data berat badan (dalam kg) dan tinggi badan (dalam cm), kemudian hitunglah BMI = berat badan (dalam kg) / tinggi badan (dalam m) ** 2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "masukkan berat badan anda (kg): 45\n",
+      "masukkan tinggi badan anda (cm): 160\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "terlalu kurus\n"
+     ]
+    }
+   ],
+   "source": [
+    "berat = int(input(\"masukkan berat badan anda (kg):\"))\n",
+    "tinggi = int(input(\"masukkan tinggi badan anda (cm):\"))\n",
+    "BMI = berat / (tinggi/100) ** 2\n",
+    "if(BMI < 18.5):\n",
+    "    print(\"terlalu kurus\")\n",
+    "elif(BMI <=18.5 and BMI <= 25):\n",
+    "    print(\"normal\")\n",
+    "elif(BMI < 25 and BMI <= 30):\n",
+    "    print(\"kelebihan berat badan\")\n",
+    "else:\n",
+    "    print(\"obesitas\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "3. Buatlah program untuk menentukan apakah suatu bilangan bulat positif yang dimasukkan merupakan bilangan genap atau ganjil!"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "masukkan sebuah bilangan: 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "bilangan itu adalah bilangan ganjil\n"
+     ]
+    }
+   ],
+   "source": [
+    "bilangan = int(input(\"masukkan sebuah bilangan:\"))\n",
+    "if bilangan % 2 == 0:\n",
+    "    print(\"bilangan itu adalah bilangan genap\")\n",
+    "else:\n",
+    "    print(\"bilangan itu adalah bilangan ganjil\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "4. Buatlah program yang meminta pengguna untuk memasukkan suatu bilangan bulat positif di bawah 20, kemudian tampilkan hitung mundur dari 20 sampai bilangan tersebut! (4a. Gunawan While; 4b. Gunakan For)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukkan suatu bilangan bulat positif di bawah 20: 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "20\n",
+      "19\n",
+      "18\n",
+      "17\n",
+      "16\n",
+      "15\n",
+      "14\n",
+      "13\n",
+      "12\n",
+      "11\n",
+      "10\n",
+      "9\n",
+      "8\n",
+      "7\n",
+      "6\n",
+      "5\n"
+     ]
+    }
+   ],
+   "source": [
+    "## 4a Menggunakan While\n",
+    "bilangan = int(input(\"Masukkan suatu bilangan bulat positif di bawah 20:\"))\n",
+    "if 0 < bilangan < 20:\n",
+    "         hitung = 20\n",
+    "         while hitung >= bilangan:\n",
+    "             print(hitung)\n",
+    "             hitung -= 1\n",
+    "\n",
+    "else:\n",
+    "    print(\"bilangan yang dimasukkan tidak valid, masukkan lagi bilangan bulat positif di bawah 20\")\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukkan suatu bilangan bulat positif di bawah 20: 1\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "20\n",
+      "19\n",
+      "18\n",
+      "17\n",
+      "16\n",
+      "15\n",
+      "14\n",
+      "13\n",
+      "12\n",
+      "11\n",
+      "10\n",
+      "9\n",
+      "8\n",
+      "7\n",
+      "6\n",
+      "5\n",
+      "4\n",
+      "3\n",
+      "2\n",
+      "1\n"
+     ]
+    }
+   ],
+   "source": [
+    "## 4b Menggunakan loop\n",
+    "bilangan = int(input(\"Masukkan suatu bilangan bulat positif di bawah 20:\"))\n",
+    "if 0 < bilangan < 20:\n",
+    "    for hitung in range(20, bilangan -1, -1):\n",
+    "        print(hitung)\n",
+    "\n",
+    "else:\n",
+    "    print(\"bilangan yang dimasukkan tidak valid, masukkan lagi bilangan bulat positif di bawah 20\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "5. Jika terdapat deretan angka[11,12,13,14,15,16,17,18,19,20]\n",
+    "\n",
+    "   Lakukan iterasi terhadap list angka tersebut dan tampilkan dilayar apakah angka tersebut ganjil atau genap\n",
+    "   \n",
+    "   **Hasil yang diinginkan adalah :**\\\n",
+    "   Angka 11 adalah Ganjil\\\n",
+    "   Angka 12 adalah Genap\\\n",
+    "Angka 13 adalah Ganjil\\\n",
+    "Angka 14 adalah Genap\\\n",
+    "Angka 15 adalah Ganjil\\\n",
+    "Angka 16 adalah Genap\\\n",
+    "Angka 17 adalah Ganjil\\\n",
+    "Angka 18 adalah Genap\\\n",
+    "Angka 19 adalah Ganjil\\\n",
+    "Angka 20 adalah Genap\n",
+    "   \n",
+    "    Buatlah program untuk menampilkan hasil yang diinginkan"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Angka 11 adalah Ganjil\n",
+      "Angka 12 adalah Genap\n",
+      "Angka 13 adalah Ganjil\n",
+      "Angka 14 adalah Genap\n",
+      "Angka 15 adalah Ganjil\n",
+      "Angka 16 adalah Genap\n",
+      "Angka 17 adalah Ganjil\n",
+      "Angka 18 adalah Genap\n",
+      "Angka 19 adalah Ganjil\n",
+      "Angka 20 adalah Genap\n"
+     ]
+    }
+   ],
+   "source": [
+    "angka_list = [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]\n",
+    "\n",
+    "for angka in angka_list:\n",
+    "    if angka % 2 == 0:\n",
+    "        print(f\"Angka {angka} adalah Genap\")\n",
+    "    else:\n",
+    "        print(f\"Angka {angka} adalah Ganjil\")\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "6. Jika terdapat deretan angka  sebagai berikut : angka[11,12,13,14,15,16,17,18,19,20]\n",
+    "\n",
+    "   Tampilkan hanya ditampilkan bilangan ganjil saja\n",
+    "\n",
+    "   **Hasil yang diinginkan adalah:**\\\n",
+    "   Saat ini posisi pada bilangan ganjil =  11\\\n",
+    "   Saat ini posisi pada bilangan ganjil =  13\\\n",
+    "   Saat ini posisi pada bilangan ganjil =  15\\\n",
+    "   Saat ini posisi pada bilangan ganjil =  17\\\n",
+    "   Saat ini posisi pada bilangan ganjil =  19\n",
+    "\n",
+    "   **Petunjuk: gunakan continue jika diperoleh angka genap**"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Saat ini posisi pada bilangan ganjil = 11\n",
+      "Saat ini posisi pada bilangan ganjil = 13\n",
+      "Saat ini posisi pada bilangan ganjil = 15\n",
+      "Saat ini posisi pada bilangan ganjil = 17\n",
+      "Saat ini posisi pada bilangan ganjil = 19\n"
+     ]
+    }
+   ],
+   "source": [
+    "angka_list = [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]\n",
+    "\n",
+    "for angka in angka_list:\n",
+    "    if angka % 2 == 0:\n",
+    "        continue \n",
+    "    print(f\"Saat ini posisi pada bilangan ganjil = {angka}\")\n",
+    "\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "7. Contoh program permainan menebak 3x bilangan antara 0 sampai 9. Di sini digunakan perintah break untuk keluar dari perulangan. \n",
+    "    \n",
+    "    **Petunjuk:**\n",
+    "    \n",
+    "    a. Gunakan random untuk mengenerate angka 0 sampai 9\\\n",
+    "    b. Jika tebakan lebih kecil dari bilangan random yang dihasilkan tampilkan pesan (\"Tebakanmu terlalu kecil\")\\\n",
+    "    c. Jika tebakan lebih besar dari bilangan random yang dihasilkan tampilkan pesan (\"Tebakanmu terlalu besar\")\\\n",
+    "    d. Jika tebakan sama dengan bilangan random tampilkan pesan (\"Tebakanmu benar\") dan keluar dari program (gunakan break)\n",
+    "    e. Jika sampai tiga kali bilangan random tidak berhasil ditebak maka tampilkan pesan (\"Maaf, anda kalah\")\n",
+    "    "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "================================================\n",
+      " Permainan tebak bilangan 0 - 9\n",
+      "================================================\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukkan tebakanmu:  4\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Tebakanmu terlalu besar\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukkan tebakanmu:  3\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Tebakanmu benar\n",
+      "================================================\n"
+     ]
+    }
+   ],
+   "source": [
+    "import random\n",
+    "bil = random.randint(0, 9)\n",
+    "\n",
+    "n = 0\n",
+    "\n",
+    "print(\"================================================\")\n",
+    "print(\" Permainan tebak bilangan 0 - 9\")\n",
+    "print(\"================================================\")\n",
+    "\n",
+    "while n < 3:\n",
+    "    tebakan = int(input(\"Masukkan tebakanmu: \"))\n",
+    "    n += 1\n",
+    "    \n",
+    "    if tebakan < bil:\n",
+    "        print(\"Tebakanmu terlalu kecil\")\n",
+    "    elif tebakan > bil:\n",
+    "        print(\"Tebakanmu terlalu besar\")\n",
+    "    else:\n",
+    "        print(\"Tebakanmu benar\")\n",
+    "        break  \n",
+    "\n",
+    "if tebakan != bil:\n",
+    "    print(\"Maaf, anda kalah\")\n",
+    "\n",
+    "print(\"================================================\")\n",
+    "\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "   8. Buatlah program untuk memasukan 5 bilangan antara 0 sampai 10, kemudian urutkanlah bilangan tersebut dari yang terkecil ke yang terbesar!"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 31,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "masukkan bilangan dari (0 - 10): 3\n",
+      "masukkan bilangan dari (0 - 10): 5\n",
+      "masukkan bilangan dari (0 - 10): 3\n",
+      "masukkan bilangan dari (0 - 10): 6\n",
+      "masukkan bilangan dari (0 - 10): 3\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "bilangan diurutkan [3, 3, 3, 5, 6]\n"
+     ]
+    }
+   ],
+   "source": [
+    "bilangan = []\n",
+    "for i in range(5):\n",
+    "    angka = int(input(\"masukkan bilangan dari (0 - 10):\"))\n",
+    "    bilangan.append(angka)\n",
+    "    while angka < 0 or angka > 10:\n",
+    "        angka = int(input(\"billangan harus di antara 0 samapi 10, coba lagi:\"))\n",
+    "        \n",
+    "bilangan.sort()\n",
+    "print(\"bilangan diurutkan\", bilangan)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "  9. Buatlah program untuk menghitung: 1 + 4 + 9 + 16 + ... + n ** 2 \\\n",
+    "     Banyaknya nilai n diinputkan\n",
+    "  \n",
+    "  "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 32,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Masukan banyaknya bilangan yang akan di kuadratkan :  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Jumlah deret kuadrat dari 1 hingga 5 adalah 55\n"
+     ]
+    }
+   ],
+   "source": [
+    "n=int(input(\"Masukan banyaknya bilangan yang akan di kuadratkan : \"))\n",
+    "\n",
+    "jumlah = 0\n",
+    "for i in range(1, n + 1):\n",
+    "    jumlah += i ** 2\n",
+    "\n",
+    "print(f\"Jumlah deret kuadrat dari 1 hingga {n} adalah {jumlah}\")\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "  10. Buatlah program untuk melakukan pengecekan bilangan prima\n",
+    "\n",
+    "      Bilangan dimulai dari 10 sd 20\n",
+    "      Tampilkan \"Bilangan prima\" jika bilangan tersebut adalah prima\\\n",
+    "      Bilangan prima adalah bilangan asli yang lebih besar dari 1,  yang faktor pembaginya merupakan 1 dan bilangan itu sendri.\\\n",
+    "      jika bukan prima maka tampilan hasil bahwa bilangan tersebut merupakan hasil perkalian dari bilangan dua bilangan      faktorialnya a * b\n",
+    "      \n",
+    "      Hasil yang diinginkan \n",
+    "      \n",
+    "      11 adalah bilangan prima\\\n",
+    "      12 sama dengan 2 * 6\\\n",
+    "      13 adalah bilangan prima\\\n",
+    "      14 sama dengan 2 * 7\\\n",
+    "      15 sama dengan 3 * 5\\\n",
+    "16 sama dengan 2 * 8\\\n",
+    "17 adalah bilangan prima\\\n",
+    "18 sama dengan 2 * 9\\\n",
+    "19 adalah bilangan prima"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 33,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "10 sama dengan 2 * 5\n",
+      "11 adalah bilangan prima\n",
+      "12 sama dengan 2 * 6\n",
+      "13 adalah bilangan prima\n",
+      "14 sama dengan 2 * 7\n",
+      "15 sama dengan 3 * 5\n",
+      "16 sama dengan 2 * 8\n",
+      "17 adalah bilangan prima\n",
+      "18 sama dengan 2 * 9\n",
+      "19 adalah bilangan prima\n",
+      "20 sama dengan 2 * 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "def is_prime(num):\n",
+    "    if num <= 1:\n",
+    "        return False\n",
+    "    for i in range(2, num):\n",
+    "        if num % i == 0:\n",
+    "            return False\n",
+    "    return True\n",
+    "\n",
+    "angka_list = range(10, 21)\n",
+    "\n",
+    "for angka in angka_list:\n",
+    "    if is_prime(angka):\n",
+    "        print(f\"{angka} adalah bilangan prima\")\n",
+    "    else:\n",
+    "        for i in range(2, angka):\n",
+    "            if angka % i == 0:\n",
+    "                faktor1 = i\n",
+    "                faktor2 = angka // i\n",
+    "                print(f\"{angka} sama dengan {faktor1} * {faktor2}\")\n",
+    "                break\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 4
+}

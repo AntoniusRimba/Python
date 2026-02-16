@@ -1,0 +1,4 @@
+Houston,14.87
+Los Angeles,5.26
+New York,3.25
+Chicago,-1.03
